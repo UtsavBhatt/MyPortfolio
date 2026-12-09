@@ -48,6 +48,13 @@ classes: wide portfolio-page work-hub
   <div class="work-section-heading"><span>02</span><h2>Technical Skills</h2></div>
   <p class="section-lede">Workbooks, code and data workflows built to answer specific financial questions.</p>
   <div class="project-card-grid">
+    <a class="project-card project-card-blue" href="{{ '/projects/bond-desk/' | relative_url }}">
+      <div class="project-card-meta"><span>FIXED INCOME · PYTHON · STREAMLIT</span><span class="work-state state-live">LIVE APPLICATION</span></div>
+      <h3>Bond Desk — Portfolio Analytics</h3>
+      <p>An interactive fixed income dashboard for bond pricing, yield and duration measures, portfolio DV01, Treasury benchmark comparisons and parallel rate-shock scenarios.</p>
+      <div class="project-tags"><span>Bond analytics</span><span>Risk scenarios</span><span>Streamlit</span></div>
+      <span class="project-card-link">Open project overview ↗</span>
+    </a>
     <a class="project-card project-card-green" href="{{ '/projects/waynetech-financial-model/' | relative_url }}">
       <div class="project-card-meta"><span>EXCEL · ACCOUNTING · MODELLING</span><span class="work-state state-live">WORKBOOK</span></div>
       <h3>WayneTech — Transactions to Financial Statements</h3>
